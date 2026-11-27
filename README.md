@@ -98,3 +98,12 @@ Agent runs require Claude Code: `npx playwright init-agents --loop=claude`, then
 for the `playwright-test-planner` / `-generator` / `-healer` agents.
 
 MIT. No affiliation with the Playwright team — independent evaluation.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Hands-On with Playwright Test Agents: Planner, Generator, Healer — Measured](https://garyparker.dev/blog/hands-on-with-playwright-test-agents)
+- Video: [youtu.be/eWpzpwyMTkk](https://youtu.be/eWpzpwyMTkk)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
